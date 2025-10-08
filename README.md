@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou [Seu Nome Aqui]
+# 👋 Olá! Eu sou [Lucas Gabriel]
 
 Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitHub**, **programação** e **criação de projetos web e mobile**. Tenho interesse especial em [escreva seu interesse aqui: ex. Front-End, Back-End, Mobile, Banco de Dados, UX/UI, etc.].
 
@@ -32,8 +32,8 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 
 | Projeto               | Preview Online                        | Tecnologias Usadas        |
 |-----------------------|-------------------------------------|--------------------------|
-| **Nome do Projeto 1** | [🔗 Ver online](https://seu-link.com) | HTML / CSS / JS          |
-| **Nome do Projeto 2** | [🔗 Ver online](https://seu-link.com) | Node.js / Express / MySQL|
+| **Curriculo Digital** | [🔗 Ver online](https://lucas100809.github.io/aulin/) | HTML / CSS / JS          |
+| **Tabela Brasileirão** | [🔗 Ver online](https://lucas100809.github.io/TABELA-BRASILERINHO/) | Node.js / Express / MySQL|
 | **Nome do Projeto 3** | [🔗 Ver online](https://seu-link.com) | Flutter / Dart           |
 
 > 💡 Dica: Quando você publicar um projeto no GitHub Pages, coloque o link aqui!
@@ -42,11 +42,11 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 
 ## 💡 Sobre Mim
 
-- 🎓 Atualmente estudo no **[Nome da sua escola]**
-- 💻 Estou aprendendo **[tecnologias que está aprendendo]**
-- 🎯 Meu objetivo é **[coloque seu objetivo, exemplo: ser desenvolvedor Full Stack]**
-- 📚 Gosto de aprender sobre **[áreas de interesse]**
-- ✝ [Se quiser, coloque uma frase ou versículo que te inspire]
+- 🎓 Atualmente estudo no **[Sesi Guarulhos]**
+- 💻 Estou aprendendo **[a desenvolver sistemas]**
+- 🎯 Meu objetivo é **[ser um grande trabalhador na minha área]**
+- 📚 Gosto de aprender sobre **[tecnologia, cultura e arte]**
+- ✝ [Algumas batalhas não são vencidas com força, mas com o silêncio de quem já entendeu o próprio caminho]
 
 ---
 
