@@ -58,13 +58,13 @@ Sou estudante do **Ensino Médio no SESI Guarulhos** e do curso Técnico em **De
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 🏆 Troféus
 
+[![Troféus](https://github-profile-trophy.vercel.app/?username=Lucas100809&theme=tokyonight)](https://github.com/ryo-ma/github-profile-trophy)
 
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=Lucas100809&show_icons=true&theme=tokyonight)
+## 📈 Gráfico de Contribuições
 
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas100809&layout=compact&theme=tokyonight)
-
+[![Gráfico](https://github-readme-activity-graph.vercel.app/graph?username=Lucas100809&theme=tokyo-night)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 ---
 
 ⭐ **Obrigado por visitar meu perfil!** Fique à vontade para conhecer meus projetos e acompanhar minha evolução como desenvolvedor.
