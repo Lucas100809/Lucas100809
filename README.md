@@ -60,9 +60,10 @@ Sou estudante do **Ensino Médio no SESI Guarulhos** e do curso Técnico em **De
 
 ## 📊 Estatísticas do GitHub
 
-![Lucas GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lucas100809&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas100809&layout=compact&theme=tokyonight&hide_border=true)
+![Estatísticas](https://github-readme-stats.vercel.app/api?username=Lucas100809&show_icons=true&theme=tokyonight)
+
+![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas100809&layout=compact&theme=tokyonight)
 
 ---
 
