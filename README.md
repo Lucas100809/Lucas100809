@@ -37,7 +37,7 @@ Sou estudante de **Desenvolvimento de Sistemas** e estou aprendendo sobre **GitH
 | **Grid** | [🔗 Ver online]((https://lucas100809.github.io/monocrom-tico/)) | HTML5 / CSS3 / JavaScript |
 | **Layout Responsivo** | [🔗 Ver online]((https://lucas100809.github.io/griddd/)) | HTML5 / CSS3 / Bootstrap Grid System |
 
-> 💡 Dica: Quando você publicar um projeto no GitHub Pages, coloque o link aqui!
+
 
 ---
 
