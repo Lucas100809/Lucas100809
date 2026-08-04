@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,100:2563EB&text=Lucas%20Gabriel%20de%20Moura%20Adorni&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Desenvolvedor%20de%20Sistemas%20%7C%20Estudante%20SENAI%20e%20SESI&descAlignY=60&descSize=18"/>
+</p>
+
+
+
 # 👋 Olá! Eu sou Lucas Gabriel
 
 Sou estudante do **Ensino Médio no SESI Guarulhos** e do curso Técnico em **Desenvolvimento de Sistemas** no **SENAI**.
@@ -60,11 +66,7 @@ Sou estudante do **Ensino Médio no SESI Guarulhos** e do curso Técnico em **De
 
 
 
-## 🏆 Troféus do GitHub
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Lucas100809&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15" />
-</p>
 
 ## 📈 Gráfico de Contribuições
 
