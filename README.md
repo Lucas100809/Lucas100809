@@ -41,7 +41,7 @@ Sou estudante do **Ensino Médio no SESI Guarulhos** e do curso Técnico em **De
 | **Loja de Tecnologia** | [🔗 Ver online](https://lucas100809.github.io/Bootstrap2/) | HTML5 • CSS3 • Bootstrap 5 • JavaScript |
 | **Site Monocromático** | [🔗 Ver online](https://lucas100809.github.io/monocrom-tico/) | HTML5 • CSS3 • JavaScript |
 | **Bootstrap Grid** | [🔗 Ver online](https://lucas100809.github.io/griddd/) | HTML5 • CSS3 • Bootstrap Grid System |
-| **IconGrid** | [🔗 Ver online](https://github.com/Lucas100809/icons) | HTML5 • CSS3 • Bootstrap Icons • Bootstrap 5 | 
+| **IconGrid** | [🔗 Ver online](https://lucas100809.github.io/icons/) | HTML5 • CSS3 • Bootstrap Icons • Bootstrap 5 | 
 
 ---
 
